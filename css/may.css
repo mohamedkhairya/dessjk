@@ -1,0 +1,572 @@
+
+
+
+.parent{
+  background-color: #eee;
+ 
+}
+/* .conttainer{
+  padding: 0 15px 0 15px;
+  margin-left: auto;
+  margin-right: auto;
+width: 600px;
+background-color: #aaa;
+}
+ */
+
+
+
+/* container */
+
+body {
+    font-family: "work sans", Hacen Maghreb;
+}
+ /* start Hero */
+
+
+
+
+.Hero .time {
+background-color: rgb(245, 245, 245);
+text-align: left;
+ padding: 20px;
+}
+.Hero .imge img{
+    max-width: 400px;
+    margin-top: 50px;
+    border-radius: 10%;
+    float: right;
+    margin-right: 10%;
+}
+.Hero .text{
+    max-width: 600px;
+
+}
+.Hero .text h1{
+font-size: 50px;
+}
+.Hero .text p{
+font-size: 20px;
+color: rgb(46, 46, 46);
+}
+
+.submit {
+  float: left;
+
+}
+
+.submit ul li{
+   list-style: none;
+ display: inline-block;
+ margin: 10px;
+ list-style: none;
+ display: inline-block;
+ margin: 10px;
+}
+
+
+.Hero .submit .s{
+    background-color: teal;
+    color: white;
+    font-size: 20px;
+      border-radius: 10px;
+
+}
+.Hero .submit .u{
+    font-size: 20px;
+      border-radius: 10px;
+}
+
+
+.clr{
+  clear: both;
+}
+ /* end Hero */
+
+/* .Choose{
+  padding-top: 50px;
+  padding-bottom: 50px;
+  margin: 0;
+} */
+ /* .FitCore-x{
+  color: #cfcfcf;
+  text-align: center;
+  font-size: 50px;
+  margin: 25px;
+}
+
+.FitCore-x + P{
+  text-align: center;
+    margin: -40px 0 2px;
+    font-size: 20px;
+}
+.Choose .cont{
+   background-color: rgb(245, 245, 245);
+   justify-content: space-between;
+   display: flex;
+       align-items: center;
+   margin-left: auto;
+}
+ 
+.Choose .cont .why {
+      margin: 50px;
+    background-color: rgb(46, 45, 45);
+    border-radius: 15px
+        
+
+}
+
+.why:hover {
+  transform: translateY(-5px);
+}
+
+ .why{
+  text-align: center;
+    border-radius: 20px;
+   padding: 30px; 
+  width: 300px;
+ transition: transform 0.3s ease;
+
+}
+
+ 
+    
+
+.Choose .cont .why img{
+    width: 50%;
+    align-items: center;
+margin:0 auto 20px;   
+display: block;
+
+
+}
+
+.Choose .cont .why h3{
+  color: rgb(245, 220, 110);
+  margin-bottom: 0px;
+}
+
+.Choose .cont .why p{
+  color: rgb(255, 255, 255);
+} */
+
+
+/* start Why Choose FitCore Gym */
+.Choose {
+  margin: 50px 0;
+  padding-top: 50px;
+}
+
+.Choose-x {
+  color: #000000;
+  text-align: center;
+  font-size: 50px;
+  margin: 25px;
+}
+
+.Choose-x + p {
+  text-align: center;
+  margin: -40px 0 2px;
+  font-size: 20px;
+}
+
+.Choose-d {
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.Choose-v {
+  background-color: black;
+  float: left;
+  width: 31%;
+  margin: 1%;
+  border-radius: 20px;
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+  min-height: 300px;
+  transition: transform 0.3s ease;
+  border-width: 2px;
+  border-style: solid;
+  border-color: rgb(216, 189, 69);
+}
+
+.Choose-v:hover {
+  transform: translateY(-5px);
+}
+
+.Choose img {
+  width: 100px;
+}
+
+.Choose h3 {
+  color: rgb(245, 220, 110);
+}
+
+.Choose p {
+  color: rgb(131, 131, 131);
+}
+
+.clr {
+clear: both;
+}
+/* end Why Choose FitCore Gym */
+
+
+
+
+/* start More Than Just a Gym */
+.more .than{
+ padding: 20px;
+ margin-top: 40px;
+
+}
+ .than{
+  margin: 40px;
+ }
+ .Gym-g{
+  text-align: left;
+    float: right;
+
+
+ }
+.just img{
+     width: 600px;
+    border-radius: 20px;
+    float: left;
+    margin-top: 20px;
+}
+/* end More Than Just a Gym */
+ 
+
+/* .Say-x{
+ color: #cfcfcf;
+  text-align: center;
+  font-size: 50px;
+  margin: 25px;
+}
+
+.Say-x + p{
+  text-align: center;
+    margin: -40px 0 2px;
+    font-size: 20px;
+}
+
+
+.Members .Our {
+   background-color: rgb(245, 245, 245);
+   justify-content: space-between;
+   display: flex;
+       align-items: center;
+   margin-left: auto;
+
+} 
+.Members .Our  .max {
+    margin: 50px;
+        background-color: rgb(46, 45, 45);border-radius: 15px;
+
+
+}
+.Members .Our  .max img{
+    max-width: 50px;
+    align-items: center;
+border-radius: 100%;
+margin-bottom: 10px;    
+
+}
+
+
+.Members .Our  .max .info h3{
+    line-height: 10px;
+    color: rgb(245, 220, 110);
+    text-align: right;
+}
+.Members .Our  .max .info p{
+    text-align: center;
+    color: white;    
+}
+
+.Members {
+  text-align: center;
+}
+
+
+.Say p {
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+
+/* end What Our Members Say */
+/* start What Our Members Say */
+.members {
+    background-color: rgb(243, 243, 243);
+    padding-top: 40px;
+}
+
+.Say-x{
+   color: #333131;
+  text-align: center;
+  font-size: 50px;
+  margin: 25px;
+
+}
+
+.Say-x + p{
+      text-align: center;
+    margin: -40px 0 2px;
+    font-size: 20px;
+    color: #b1afaf;
+}
+
+.Our{
+    margin-top: 50px}
+
+
+.info-h{
+    float: left;
+  width: 31%;
+  margin: 1%;
+  background-color: #161616;
+    min-height: 300px;
+  border-radius: 20px;
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+    transition: transform 0.3s ease;
+  border-width: 2px;
+  border-style: solid;
+border-color: rgb(216, 189, 69);
+}
+
+.info-h:hover {
+  transform: translateY(-5px);
+}
+
+.info-h img{
+   max-width: 50px;
+border-radius: 100%;
+margin-bottom: 10px; 
+line-height: 10px;
+
+}
+
+.info-h h3{
+  color:  rgb(245, 220, 110);
+}
+
+.info-h p{
+  color: rgb(255, 255, 255);
+}
+
+
+.nuber{
+      padding: 12px;
+    
+      
+}
+
+
+.nuber-h{
+    background-color: #161616;
+    width:23%;
+
+    text-align: center;
+    transition: transform 0.3s ease;
+    float: left;
+   margin: 50px 13px 50px 13px;
+   border-radius: 15px;
+}
+ 
+.nuber h2 {
+  color: rgb(216, 189, 69);
+}
+
+.nuber p{
+  color: rgb(255, 255, 255);
+}
+.nuber .nuber-x  h2{
+  color: rgb(245, 220, 110);
+ 
+}
+
+.nuber .nuber-h:hover {
+  transform: translateY(-5px);
+}
+.clr{
+  clear: both;
+}
+
+ /* end nuber */
+
+
+
+
+/* start  */
+/* .max {
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.max:hover {
+  transform: translateY(-5px);
+}
+
+.max img {
+  width: 60px;
+}
+
+.max h3 {
+  font-size: 1.2rem;
+  color: #111;
+  margin-bottom: 5px;
+  display: flex;
+}
+
+
+
+.max p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+
+} */
+/* start nuber */
+
+
+
+
+
+
+   /* start Ready to Start Your Fitness Journey? */
+
+   .ready{
+        margin-top: 50px;
+   }
+
+.fitness {
+  max-width: 800px;
+  margin: 50px auto;
+  background-color: #cfcfcf;
+  padding: 30px;
+  border-radius: 20px;
+  
+}
+
+.start-x {
+  color: #111;
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.start-x + p {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+
+.fitness-s {
+  float: left;
+  width: 46%;
+  margin-right: 4%;
+  margin-bottom: 20px;
+}
+
+.fitness-s:last-child {
+  margin-right: 0;
+}
+
+.fitness-x {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #000;
+  font-weight: bold;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #888;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+textarea {
+  height: 80px;
+  resize: none;
+}
+
+.x {
+  background-color: #000;
+  color: rgb(245, 220, 110);
+  font-size: 22px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+}
+
+
+.fitness- {
+  text-align: center;
+  color: #000;
+  font-size: 14px;
+}
+
+.clr {
+  clear: both;
+}
+   /* end Ready to Start Your Fitness Journey? */
+
+    /* start FitCore  */
+
+.FitCore{
+  background-color: black ;
+margin: 50px 0 0 0;
+border-radius: 20px;
+padding: 30px;
+}
+
+.FitCore-m{
+  float: left;
+    text-align: center ;
+  color: beige;
+ width: 33.333%;
+display: block;
+}
+
+.FitCore-m a {
+  text-decoration: none;
+  color: rgb(245, 220, 110);
+}
+.zz ul li{
+ list-style: none;
+ display: inline-block;
+ margin: 20px;
+}
+
+.FitCore-o a {
+  text-decoration: none;
+  color: rgb(245, 220, 110);
+}
+.cc ul{
+  float: right;
+}
+.cc ul li{
+ list-style: none;
+ display: inline-block;
+ margin: 10px;
+}
+  .clr{
+    clear: both;
+  }
